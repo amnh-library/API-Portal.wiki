@@ -1,1 +1,1 @@
-[Home] -|- [Project Vision] -|- [Code Standards](https://github.com/amnh-library/API-Portal/wiki/Code-Standards) -|- [System Architecture]
+[Home] -|- [Project Vision] -|- [Code Standards](https://github.com/amnh-library/API-Portal/wiki/Code-Standards) -|- [System Architecture](https://github.com/amnh-library/API-Portal/wiki/System-Architecture)
