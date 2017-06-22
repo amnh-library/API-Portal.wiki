@@ -9,9 +9,15 @@ _**The library has resources about the Whitney South Sea Expedition in all of ou
 
 ## Library API
 
-### ElasticSearch
+The Library API leverages the APIs of the existing Library Systems to scrape relevant metadata about the data in those systems. These data are scraped once a week and stored in Elasticsearch indexes, where they become searchable information. The Library API primarily relies on the unique entity records from xEAC to return collated results; ultimately the goal is to return related search results based upon the relationships between xEAC entities, as per the image referenced in the previous section. An API server application then waits for RESTful requests to respond with data about People, Departments, Expeditions, and Exhibitions or for text or image search requests. The API server queries Elasticsearch for search requests or to provide detail results for individual unique xEAC entities.
+
+### Elasticsearch
+
+An [Elasticsearch](https://www.elastic.co/) server stores multiple indexes of relevant metadata, sometimes several indexes for a single Library System. Some or all of these indexes can be queried by the API server application. This Elasticsearch server can also be explored or create visualizations on internal AMNH networks using [Kibana](https://www.elastic.co/products/kibana). There are Python scripts that scrape the Library Systems using their individual APIs and then create the necessary search indexes; these scripts are within the "scrape" directory of this repository, and run as cron tasks on a weekly basis.
 
 ### API Server
+
+The API server is a [node.js](https://nodejs.org/en/) [Express](http://expressjs.com/) application which runs as a systemd service on Library VM servers. The majority of the code in this repository is for the API server application. It receives and processes REST requests and queries Elasticsearch for search and detail results.
 
 ## Library MetaSearch
 
