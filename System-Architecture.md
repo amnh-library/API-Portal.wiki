@@ -1,4 +1,4 @@
-The AMNH API Portal currently only hosts the unified AMNH Library API. This page will document the existing infrastructure and architecture of the Library API, a model of Library systems, and the Library MetaSearch prototype application that runs on top of the Library API.
+The AMNH API Portal currently only hosts the unified AMNH Library API. This page will document a model of Library systems, the existing infrastructure and architecture of the Library API, and the Library MetaSearch prototype application that runs on top of the Library API.
 
 ## Library Systems
 
