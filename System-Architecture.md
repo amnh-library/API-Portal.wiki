@@ -27,4 +27,4 @@ The API server is a [node.js](https://nodejs.org/en/) [Express](http://expressjs
 
 ## Library MetaSearch
 
-The Library MetaSearch application is a [React](https://facebook.github.io/react/) application that makes calls to the Library API Server to perform searches and return results. You can learn more about the Library Metasearch application in its [project wiki]().
+The Library MetaSearch application is a [React](https://facebook.github.io/react/) application that makes calls to the Library API Server to perform searches and return results. You can learn more about the Library Metasearch application in its [project wiki](https://github.com/amnh-library/metasearch/wiki).
