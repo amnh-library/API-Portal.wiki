@@ -21,3 +21,4 @@ The API server is a [node.js](https://nodejs.org/en/) [Express](http://expressjs
 
 ## Library MetaSearch
 
+You can learn more about the Library Metasearch application in its [project wiki]().
