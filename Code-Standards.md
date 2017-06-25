@@ -1,1 +1,1 @@
-This page will contain the coding standards for this project as well as pointers to internal instructions for how to get started with developing on Museum systems.
+This page will contain the coding standards for this project.
