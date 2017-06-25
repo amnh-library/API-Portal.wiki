@@ -1,3 +1,6 @@
+## Code Standards
+
+Be sure to check out the [code standards]() before making any contributions.
 
 ## Git Branching and Features
 
