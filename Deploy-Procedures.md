@@ -7,14 +7,17 @@ The first step of staging a deployment to development is to make sure that the m
     git checkout master
     git merge --no-ff development
 
-Now that master is ready to deploy, proceed to the dev server and run:
+Now that master is ready to deploy, go to the dev server and stop the API service in systemd:
+
+    /bin/systemctl stop nodejs-api.service
+
+Next run:
 
     cd API-Portal
     git pull origin master
 
-Next you will run these commands to stop and start the API as a service in systemd:
+Finally start the API in systemd:
 
-    /bin/systemctl stop nodejs-api.service
     /bin/systemctl start nodejs-api.service
 
 The API should now be running, and the web server should already be pointing at it on http://api-dev.library.amnh.org.
