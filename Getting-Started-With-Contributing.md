@@ -1,6 +1,6 @@
 ## Code Standards
 
-Be sure to check out the [code standards]() before making any contributions.
+Be sure to check out the [code standards](https://github.com/amnh-library/API-Portal/wiki/Code-Standards) before making any contributions.
 
 ## Git Branching and Features
 
