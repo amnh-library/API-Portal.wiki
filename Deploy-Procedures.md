@@ -9,20 +9,15 @@ The first step of staging a deployment to development is to make sure that the m
 
 Now that master is ready to deploy, proceed to the dev server and run:
 
-    cd metasearch
+    cd API-Portal
     git pull origin master
 
-Next you will run these commands to remove the existing production deploy:
+Next you will run these commands to stop and start the API as a service in systemd:
 
-    cd library-metasearch/build
-    rm -rf *
+    /bin/systemctl stop nodejs-api.service
+    /bin/systemctl start nodejs-api.service
 
-Next run the build command:
-
-    cd ..
-    npm run build
-
-There should now be a new minified version of the metasearch application living in the build directory, and the web server should already be pointing at it on http://search-dev.library.amnh.org.
+The API should now be running, and the web server should already be pointing at it on http://api-dev.library.amnh.org.
 
 ### Production Deploy
 
