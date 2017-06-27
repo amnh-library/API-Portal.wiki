@@ -20,8 +20,8 @@ Finally start the API in systemd:
 
     /bin/systemctl start nodejs-api.service
 
-The API should now be running, and the web server should already be pointing at it on http://api-dev.library.amnh.org.
+The API should now be running, and the web server should already be pointing at it on http://api-dev.library.amnh.org. Please note this URL is currently only available to you if you are on internal AMNH networks.
 
 ### Production Deploy
 
-Please contact IT to schedule a production deploy using standard call center procedure. When the dev server is tested and ready, IT will mirror dev into production.
+Please contact IT to schedule a production deploy using standard call center procedure. When the dev server is tested and ready, IT will mirror dev into production at the URL http://api.library.amnh.org/. Please note this URL is currently only available to you if you are on internal AMNH networks.
